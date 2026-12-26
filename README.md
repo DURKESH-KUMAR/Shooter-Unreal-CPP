@@ -1,86 +1,53 @@
-# Shooter‑Unreal‑CPP
+# Third-Person Shooter (Unreal C++)
 
-Third‑Person Shooter Game built using Unreal Engine (C++)
+> A third-person shooter in Unreal Engine 5 and C++, with behaviour-tree enemies.
 
-------------------------------------------------------------------------
+Eliminate every enemy to win. Enemies track the player, remember where they last saw them and shoot on sight.
 
-## 📌 Overview
+## Features
 
-Shooter‑Unreal‑CPP is a third‑person shooter project developed using
-Unreal Engine with C++ for core gameplay systems.\
-This project serves as a foundation for building advanced shooter
-mechanics and learning Unreal C++ architecture.
+- Third-person character with health and death
+- Line-trace gun with damage
+- Enemy AI using a behaviour tree and blackboard
+- "Kill 'Em All" game mode with win and lose endings
 
-------------------------------------------------------------------------
+## Controls
 
-## 🎮 Features
+| Action | Input |
+| --- | --- |
+| Move | WASD |
+| Look | Mouse |
+| Jump | Space |
+| Shoot | Left mouse button |
 
--   Player movement and camera control\
--   Aiming and shooting mechanics\
--   Weapon handling system\
--   Basic HUD system\
--   Modular C++ gameplay architecture
+## Files
 
-------------------------------------------------------------------------
+- `Source/Shooter/ShooterCharacter.cpp` - character movement, health and shooting
+- `Source/Shooter/Gun.cpp` - line trace and damage
+- `Source/Shooter/ShooterAIController.cpp` - enemy AI setup
+- `Source/Shooter/BTService_PlayerLocation.cpp`, `Source/Shooter/BTService_PlayerLocationIfSeen.cpp` - behaviour-tree services that track the player
+- `Source/Shooter/BTTask_Shoot.cpp`, `Source/Shooter/BTTask_ClearBlackboardValue.cpp` - behaviour-tree tasks
+- `Source/Shooter/KillEmAllGameMode.cpp` - win and lose rules
+- `Source/Shooter/ShooterPlayerController.cpp` - end-of-game handling
+- `Content/Level/Test.umap` - game level
 
-## 📂 Project Structure
+## Getting started
 
-Shooter‑Unreal‑CPP/ ├── Config/ \# Unreal configuration files\
-├── Content/ \# Game assets (maps, models, textures)\
-├── Source/ \# C++ source files\
-├── Shooter.uproject \# Unreal project file\
-├── Shooter.sln \# Visual Studio solution\
-├── README.md \# Project documentation
+```bash
+git clone --depth 1 https://github.com/DURKESH-KUMAR/Shooter-Unreal-CPP.git
+cd Shooter-Unreal-CPP
+```
 
-------------------------------------------------------------------------
+The repository is large (about 1.8 GB), so `--depth 1` skips the older history.
 
-## 🛠 Requirements
+1. Install Unreal Engine **5.5** and Visual Studio 2022 with the **Game development with C++** workload.
+2. Right-click `Shooter.uproject` and choose **Generate Visual Studio project files**.
+3. Open `Shooter.uproject`, let Unreal build the `Shooter` module when asked, then press **Play**.
 
--   Unreal Engine 5.x\
--   Visual Studio 2022 with C++ Development tools\
--   Windows 10/11 (recommended)\
--   Git
+## License
 
-------------------------------------------------------------------------
+Shared for educational and learning purposes.
 
-## 🚀 Setup Instructions
+## Author
 
-1.  Clone the repository: git clone
-    https://github.com/DURKESH-KUMAR/Shooter-Unreal-CPP.git
-
-2.  Open Shooter.uproject in Unreal Engine.
-
-3.  If prompted, rebuild the project in Visual Studio.
-
-4.  Click Play inside Unreal Editor to run the game.
-
-------------------------------------------------------------------------
-
-## 🧠 Learning Goals
-
--   Understanding Unreal Engine C++ project structure\
--   Implementing shooter mechanics\
--   Working with character movement and input binding\
--   Integrating C++ with Unreal Blueprints
-
-------------------------------------------------------------------------
-
-## 📌 Future Improvements
-
--   Enemy AI system\
--   Multiple weapon types\
--   Health and damage system\
--   Multiplayer support\
--   Advanced UI and game states
-
-------------------------------------------------------------------------
-
-## 👤 Author
-
-Durkesh Kumar S
-
-------------------------------------------------------------------------
-
-## 📜 License
-
-This project is for educational and learning purposes.
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
